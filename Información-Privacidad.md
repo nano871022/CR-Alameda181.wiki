@@ -1,0 +1,1 @@
+Esta aplicación no recolecta ninguna información de los usuarios y tampoco pone publicidad en esta aplicacion es solo para tener información ala mano sobre la unidad residencial
